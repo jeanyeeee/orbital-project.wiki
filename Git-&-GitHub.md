@@ -4,9 +4,14 @@ How to use GitHub and Git for Orbital (for this workshop)
 * Git: Version control
 * GitHub: Uses git to host repository
 
-## Git: Version Control
+# Git: Version Control
 "Branches" -> work on another version of your files, and then merge later to the master branch
 "Staging Area" -> changes to include in a single commit
+
+# [GitHub Repositories: What are those?](https://nus-cs2103-ay2122s2.github.io/website/se-book-adapted/chapters/revisionControl.html#remote-repositories)
+GitHub hoses the version of the repository hosted on the internet. You have a copy of this repository in your local.
+![image](https://user-images.githubusercontent.com/87226663/168412782-ed46f078-8129-4945-8386-30531a70e761.png)
+
 ## Set Up
 Initalising a repository
 * `mkdir orbital-git-demo` 
@@ -32,7 +37,7 @@ Initalising a repository
 `git log -help` : using the -help will give you more details on what the flags do
 `git reset <change number: long list>`: undo the change
 
-##Ignore Files (.gitignore)
+## Ignore Files (.gitignore)
 Changes are committed line-by-line, for statics like images, word, we do not need these files to be version controlled.
 Files like API, secret, should be ignored since there are no changes.
 * .gitignore <filename>
@@ -41,11 +46,14 @@ In the file, add in the file name.
 * `git commit -m "Git Ignore File"`
 
 ## Separate work into different own branch
+### Create Branches
 ![image](https://user-images.githubusercontent.com/87226663/168412101-7199ba88-e596-48db-8fda-66b4021368ce.png)
 * "master" -> this is the master branch
 * `git checkout -b new-branch-name` : creates and checks out to a new branch
 * `git checkout branch-name` : changing branches
 * `git checkout branch-to-merge` , `git merge branch-to-merge`: add to the main
+### Delete Branches (Pruning)
+* `git branch -d branch-name` : do not have to rush into deleting branches, only delete if you really do not need 
 
 ### What if there is a conflict when merging?
 ![image](https://user-images.githubusercontent.com/87226663/168412472-f9a5782c-773a-42c6-b549-bc01bf1c3482.png)
@@ -56,6 +64,7 @@ You have to resolve it manually, by going into the file.
 You have done it successfully if, <br>
 ![image](https://user-images.githubusercontent.com/87226663/168412566-948b806a-f61d-46bc-836b-16ea040928a3.png)
 **Add -> Commit -> Checkout**
+
 
 
 
