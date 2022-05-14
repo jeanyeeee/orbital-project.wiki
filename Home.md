@@ -1,1 +1,16 @@
-Welcome to the orbital-project wiki!
+# ✨Welcome To Jean's Orbital Project Wiki 2022✨
+I will be documenting everything (at least I will try to) that I will be doing in Orbital!
+Our team has decided to build a mobile application based on residential dining in RCs. 
+The main tech stack includes React Native, and Firebase.
+
+## Get Started
+Here are the links fto all the wiki-pages, aka my notes 
+* Environment Setup: React Native, Node.js, VSC
+* Git: Common Commands
+* GitHub: Common Commands
+
+## Get There 
+* React Native (Pt 1)
+* React Native (Pt 2) 
+
+## Get Ahead 
