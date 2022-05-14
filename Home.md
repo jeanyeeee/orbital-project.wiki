@@ -14,3 +14,4 @@ Here are the links fto all the wiki-pages, aka my notes
 * React Native (Pt 2) 
 
 ## Get Ahead 
+[Recommended Resources](https://docs.google.com/document/d/1FExr2vMQSwLWZfnikJHDgmnmTRnBAVHyC5K-7XzOOjY/edit)
