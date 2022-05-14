@@ -27,6 +27,8 @@ From the local repo to the remote repository, using `cat <file-name>`
 Creating a copy of the remote repository in your local, `git clone <cloning URL>`
 
 ## Fork
+Similar to using someone else's template, you can fork to your own repo. (Only on GitHub)
+
 
 ## Set Up
 Initalising a repository
@@ -85,3 +87,5 @@ You have done it successfully if, <br>
 
 
 ## Push and pull changes to/from a common repository
+### Pull Requests
+Similar to reviewing other people's work, we can ask our partners to make requests to change our code
