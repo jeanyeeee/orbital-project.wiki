@@ -5,9 +5,9 @@ The main tech stack includes React Native, and Firebase.
 
 ## Get Started
 Here are the links fto all the wiki-pages, aka my notes 
-* Environment Setup: React Native, Node.js, VSC
-* Git: Common Commands
-* GitHub: Common Commands
+* [Environment Setup : Set Up Your App](https://github.com/jeanyeeee/orbital-project/wiki/Setup-&-Project)
+* [Git: Common Commands] (https://github.com/jeanyeeee/orbital-project/wiki/)
+* [GitHub: Common Commands] (https://github.com/jeanyeeee/orbital-project/wiki/)
 
 ## Get There 
 * React Native (Pt 1)
