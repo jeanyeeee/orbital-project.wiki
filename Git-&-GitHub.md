@@ -30,6 +30,7 @@ Initalising a repository
 
 ### What are the commands? 
 `git log -help` : using the -help will give you more details on what the flags do
+`git reset <change number: long list>`: undo the change
 
 ##Ignore Files (.gitignore)
 Changes are committed line-by-line, for statics like images, word, we do not need these files to be version controlled.
@@ -39,10 +40,23 @@ In the file, add in the file name.
 * `git add .gitignore`
 * `git commit -m "Git Ignore File"`
 
-
 ## Separate work into different own branch
 ![image](https://user-images.githubusercontent.com/87226663/168412101-7199ba88-e596-48db-8fda-66b4021368ce.png)
 * "master" -> this is the master branch
 * `git checkout -b new-branch-name` : creates and checks out to a new branch
 * `git checkout branch-name` : changing branches
+* `git checkout branch-to-merge` , `git merge branch-to-merge`: add to the main
+
+### What if there is a conflict when merging?
+![image](https://user-images.githubusercontent.com/87226663/168412472-f9a5782c-773a-42c6-b549-bc01bf1c3482.png)
+* `git log -graph -all`: shows the conflict between the branches
+![image](https://user-images.githubusercontent.com/87226663/168412531-b92ddda0-1062-42a0-86c8-f661525f408f.png)
+You have to resolve it manually, by going into the file. 
+<br>
+You have done it successfully if, <br>
+![image](https://user-images.githubusercontent.com/87226663/168412566-948b806a-f61d-46bc-836b-16ea040928a3.png)
+**Add -> Commit -> Checkout**
+
+
+
 ## Push and pull changes to/from a common repository
