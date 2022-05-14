@@ -20,4 +20,9 @@ You will use the developer tools most often: `d`
 # Project 
 ## Starting your first project
 The project will be opened in the web browser in the localhost http://localhost:19006/
-Whatever changes you make in VSC under App.json will automatically be shown on the localhost!
+Whatever changes you make in VSC under` App.json `will automatically be shown on the localhost!
+
+##How to load on Expo Go (IOS)
+Set your connection as **TUNNEL** before loading it on your phone
+![image](https://user-images.githubusercontent.com/87226663/168410305-587cb0b8-3ae4-41fb-a8fc-269b7ef3afa1.png)
+
