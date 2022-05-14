@@ -12,6 +12,22 @@ How to use GitHub and Git for Orbital (for this workshop)
 GitHub hoses the version of the repository hosted on the internet. You have a copy of this repository in your local.
 ![image](https://user-images.githubusercontent.com/87226663/168412782-ed46f078-8129-4945-8386-30531a70e761.png)
 
+## Adding Repository to Local
+`git remote add origin https://github.com/jeanyeeee/orbital-project.gite` : connecting git and github
+`git branch -M main` : change the name of the branch
+`git push -u origin main` 
+
+## Pulling into Repository
+From the remote repository -> local repo, using: `git pull`
+
+## Pushing into repository
+From the local repo to the remote repository, using `cat <file-name>`
+
+## Cloning 
+Creating a copy of the remote repository in your local, `git clone <cloning URL>`
+
+## Fork
+
 ## Set Up
 Initalising a repository
 * `mkdir orbital-git-demo` 
