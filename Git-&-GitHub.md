@@ -18,10 +18,20 @@ GitHub hoses the version of the repository hosted on the internet. You have a co
 `git push -u origin main` 
 
 ## Pulling into Repository
+To see, `git fetch`
 From the remote repository -> local repo, using: `git pull`
 
 ## Pushing into repository
 From the local repo to the remote repository, using `cat <file-name>`
+
+
+## Adding Tagging: tag release points
+Will add a tag to the change e.g. v1.0
+* Add tag
+* Push tag: git push
+
+## Projects
+Will display your to-dos and pull requests to your project
 
 ## Cloning 
 Creating a copy of the remote repository in your local, `git clone <cloning URL>`
@@ -82,8 +92,6 @@ You have to resolve it manually, by going into the file.
 You have done it successfully if, <br>
 ![image](https://user-images.githubusercontent.com/87226663/168412566-948b806a-f61d-46bc-836b-16ea040928a3.png)
 **Add -> Commit -> Checkout**
-
-
 
 
 ## Push and pull changes to/from a common repository
